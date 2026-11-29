@@ -1,0 +1,3 @@
+- insert:
+    - id: web-search-qwen
+      name: dsh-web-search-qwen
