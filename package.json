@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-search-qwen",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "DSH web search provider backed by Alibaba Bailian Token Plan (Qwen) Responses built-in web_search.",
   "keywords": [
     "dsh",
@@ -15,6 +15,7 @@
     "index.js",
     "cordis.patch.yml",
     "locale",
+    "market",
     "LICENSE",
     "README.md"
   ],

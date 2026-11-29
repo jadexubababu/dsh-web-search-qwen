@@ -18,7 +18,23 @@ DSH 的联网搜索提供方，后端是**阿里百炼 Token Plan（千问）的
 dsh plugin --profile <name> add dsh-web-search-qwen
 ```
 
-或在桌面端 **插件 → 添加插件** 里输入包名，装完点「立即启用」。也支持 tarball：`dsh plugin add ./dsh-web-search-qwen-0.2.0.tgz`。
+或在桌面端 **插件 → 添加插件** 里输入包名，装完点「立即启用」。也支持 tarball：`dsh plugin add ./dsh-web-search-qwen-0.2.1.tgz`。
+
+## 从「发现」安装
+
+桌面端「插件 → 发现」需要一个**索引 URL**。在「添加索引源」里填：
+
+```
+https://unpkg.com/dsh-web-search-qwen@latest/market/index.json
+```
+
+索引随包发布，所以只要包在 npm 上就能取到。也可以用：
+
+```
+https://cdn.jsdelivr.net/gh/jadexubababu/dsh-web-search-qwen@main/market/index.json
+```
+
+后者走 jsDelivr；**中国大陆直连访问 GitHub raw / jsDelivr 常被重置**，DSH 宿主进程若不走系统代理就会报 `ECONNRESET`，此时改用上面的 unpkg 地址。
 
 ## 启用
 
