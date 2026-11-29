@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "title": {
+    "en": "jadexubababu DSH plugins",
+    "zh": "jadexubababu 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness maintained in this repository.",
+    "zh": "本仓库维护的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "web": {
+        "title": {
+          "en": "Web & Search",
+          "zh": "联网与检索"
+        }
+      }
+    },
+    "labels": {
+      "unofficial": {
+        "title": {
+          "en": "Unofficial",
+          "zh": "非官方"
+        }
+      }
+    },
+    "sortKeys": {
+      "rating": {
+        "title": {
+          "en": "Maintenance",
+          "zh": "维护状态"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-web-search-qwen",
+      "title": {
+        "en": "Qwen Token Plan Web Search",
+        "zh": "千问 Token Plan 联网"
+      },
+      "description": {
+        "en": "Web search through the built-in web_search tool of Alibaba Bailian Token Plan (Qwen) over the Responses API. Requires your own Token Plan key, billed in Credits, 10-60s per search.",
+        "zh": "通过阿里百炼 Token Plan（千问）Responses API 的内置 web_search 提供联网检索。需自备 Token Plan 密钥，按 Credits 计费，单次约 10–60 秒。"
+      },
+      "author": "jadexubababu",
+      "homepage": "https://github.com/jadexubababu/dsh-web-search-qwen",
+      "repository": {
+        "url": "https://github.com/jadexubababu/dsh-web-search-qwen"
+      },
+      "metadata": {
+        "category": "web",
+        "keywords": [
+          "web-search",
+          "qwen",
+          "token-plan"
+        ],
+        "labels": [
+          "unofficial"
+        ],
+        "sortKeys": {
+          "rating": 1
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1795936120,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
