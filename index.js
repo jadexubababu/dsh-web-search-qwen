@@ -14,11 +14,11 @@ export const inject = ['web']
 
 export const PROVIDER_ID = 'qwen-token-plan'
 export const DEFAULT_BASE_URL = 'https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1'
-export const DEFAULT_MODEL = 'qwen3.8-flash'
+export const DEFAULT_MODEL = 'deepseek-v4.1-flash'
 export const DEFAULT_API_KEY_ENV = 'QWEN_TOKEN_PLAN_CN_API_KEY'
 export const DEFAULT_TIMEOUT_MS = 180000
 
-const USER_AGENT = 'dsh-web-search-qwen/0.2.0'
+const USER_AGENT = 'dsh-web-search-qwen/0.2.2'
 
 /**
  * The host resolves its own copy of schemastery through peer dependencies. Import
@@ -38,7 +38,7 @@ export const Config = Schema?.object({
     .description('Token Plan 兼容端点。中国区用 token-plan.cn-beijing；国际站用 token-plan.ap-southeast-1。'),
   model: Schema.string()
     .default(DEFAULT_MODEL)
-    .description('执行联网的模型。qwen3.8-flash 约 10–30 秒，qwen3.8-max 约 40–80 秒但覆盖更全。'),
+    .description('执行联网的模型（在 Token Plan 端点上的名字）。默认 deepseek-v4.1-flash，实测单次约 10–15 秒、多轮检索；qwen3.8-max 覆盖更全但约 40–80 秒。'),
   apiKey: Schema.string()
     .default('')
     .description('字面 API 密钥（sk-sp- 开头）。留空则依次查凭据引用与环境变量；不建议写进 YAML。'),

@@ -1,7 +1,7 @@
 {
   "name": "dsh-web-search-qwen",
-  "version": "0.2.1",
-  "description": "DSH web search provider backed by Alibaba Bailian Token Plan (Qwen) Responses built-in web_search.",
+  "version": "0.2.2",
+  "description": "Web search provider for DSH backed by Alibaba Bailian Token Plan (Qwen monthly plan) Responses built-in web_search. Pair it with the qwen-token-plan-cn model.",
   "keywords": [
     "dsh",
     "dsh-plugin",

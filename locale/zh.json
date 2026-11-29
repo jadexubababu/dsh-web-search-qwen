@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "千问 Token Plan 联网",
-    "description": "通过阿里百炼 Token Plan（千问）Responses API 的内置 web_search 提供联网检索。需自备 Token Plan 密钥，按 Credits 计费，单次约 10–60 秒，返回来源 URL 与一段综述（不含逐条摘要）。非官方插件，与阿里无隶属关系。"
+    "title": "千问包月套餐上网搜索插件",
+    "description": "让千问包月套餐（阿里百炼 Token Plan）在 DSH 里获得联网搜索能力：在 DSH 设置→模型 里选 qwen-token-plan-cn，本插件即为它提供 Web Search —— 每次检索调用 Token Plan 的 /responses 内置 web_search，返回真实打开的网页 URL 与一段带引用的综述。默认模型 deepseek-v4.1-flash，单次约 10–15 秒，按 Credits 计费；需自备 sk-sp- 开头的 Token Plan 密钥。非官方插件，与阿里、DeepSeek 均无隶属关系。"
   }
 }

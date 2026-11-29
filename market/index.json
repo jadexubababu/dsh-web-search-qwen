@@ -39,12 +39,12 @@
     {
       "name": "dsh-web-search-qwen",
       "title": {
-        "en": "Qwen Token Plan Web Search",
-        "zh": "千问 Token Plan 联网"
+        "en": "Token Plan CN Web Search",
+        "zh": "千问包月套餐上网搜索插件"
       },
       "description": {
-        "en": "Web search through the built-in web_search tool of Alibaba Bailian Token Plan (Qwen) over the Responses API. Requires your own Token Plan key, billed in Credits, 10-60s per search.",
-        "zh": "通过阿里百炼 Token Plan（千问）Responses API 的内置 web_search 提供联网检索。需自备 Token Plan 密钥，按 Credits 计费，单次约 10–60 秒。"
+        "en": "Gives Qwen Token Plan (Alibaba Bailian monthly plan) real web search inside DSH: pick qwen-token-plan-cn as the DSH model and this plugin backs its Web Search with the Token Plan /responses built-in web_search. Default model deepseek-v4.1-flash, about 10-15s per search, returns the URLs actually opened plus a cited synthesis. Requires your own sk-sp- Token Plan key; billed in Credits.",
+        "zh": "让千问包月套餐（阿里百炼 Token Plan）在 DSH 里获得联网搜索能力：在 DSH 设置→模型 里选 qwen-token-plan-cn，本插件即为它提供 Web Search——每次检索调用 Token Plan 的 /responses 内置 web_search，返回真实打开的网页 URL 与带引用的综述。默认模型 deepseek-v4.1-flash，单次约 10–15 秒，按 Credits 计费，需自备 sk-sp- 密钥。"
       },
       "author": "jadexubababu",
       "homepage": "https://github.com/jadexubababu/dsh-web-search-qwen",
@@ -67,8 +67,8 @@
       },
       "versions": [
         {
-          "version": "0.2.1",
-          "publishTimestamp": 1795937900,
+          "version": "0.2.2",
+          "publishTimestamp": 1795938600,
           "source": {
             "type": "npm"
           },

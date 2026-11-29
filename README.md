@@ -1,10 +1,19 @@
 # dsh-web-search-qwen
 
-DSH 的联网搜索提供方，后端是**阿里百炼 Token Plan（千问）的 Responses 内置 `web_search`**。
+**千问包月套餐上网搜索插件 / Token Plan CN Web Search**
 
-一次检索 = 一次 `POST /responses` 调用，平台在服务端跑检索，返回 `web_search_call` 里的 `action.sources[]`（真实打开过的 URL）与 `message` 里的一段综述。
+让**千问包月套餐**（阿里百炼 Token Plan）在 DSH 里获得真正的联网搜索能力。DSH 侧的用法是：在 设置 → 模型 里把提供商选成 `qwen-token-plan-cn`，本插件就为它提供 Web Search。
+
+一次检索 = 一次 `POST /responses` 调用，平台在服务端跑检索，返回 `web_search_call` 里的 `action.sources[]`（真实打开过的 URL）与 `message` 里的一段带引用的综述。
 
 > **非官方插件**：与阿里、DeepSeek 均无隶属关系。它依赖的是 Token Plan 在 Responses API 上**没有对外承诺**的内置搜索行为，厂商调整接口时可能失效。
+
+## 和「千问包月套餐」的关系
+
+- 套餐：阿里千问 Token Plan（包月，按 Credits 计费）
+- 对话模型：DSH 设置里选 `qwen-token-plan-cn`，走 `chat/completions`
+- 联网搜索：**套餐自带的联网能力不在 chat/completions 里**，只在 Responses 的 `tools: [{type:"web_search"}]` 生效，所以需要这个插件把两者接起来
+- 搜索使用的模型由插件自己设置（默认 `deepseek-v4.1-flash`），与对话模型互不影响
 
 ## 要求
 
@@ -18,7 +27,7 @@ DSH 的联网搜索提供方，后端是**阿里百炼 Token Plan（千问）的
 dsh plugin --profile <name> add dsh-web-search-qwen
 ```
 
-或在桌面端 **插件 → 添加插件** 里输入包名，装完点「立即启用」。也支持 tarball：`dsh plugin add ./dsh-web-search-qwen-0.2.1.tgz`。
+或在桌面端 **插件 → 添加插件** 里输入包名，装完点「立即启用」。也支持 tarball：`dsh plugin add ./dsh-web-search-qwen-0.2.2.tgz`。
 
 ## 从「发现」安装
 
@@ -63,7 +72,7 @@ https://cdn.jsdelivr.net/gh/jadexubababu/dsh-web-search-qwen@main/market/index.j
 | 键 | 默认 | 说明 |
 |---|---|---|
 | `baseURL` | `https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1` | 中国区端点；国际站改为 `token-plan.ap-southeast-1…`（需对应密钥） |
-| `model` | `qwen3.8-flash` | 执行联网的模型。flash 约 10–30 秒；`qwen3.8-max` 约 40–80 秒，覆盖更全 |
+| `model` | `deepseek-v4.1-flash` | 执行联网的模型（Token Plan 端点上的名字）。实测 10–15 秒、单次 3–4 轮检索；`qwen3.8-max` 覆盖更全但要 40–80 秒 |
 | `apiKey` | 空 | 字面密钥，优先级最高，不建议写进 YAML |
 | `apiKeyEnv` | `QWEN_TOKEN_PLAN_CN_API_KEY` | 凭据引用名 / 环境变量名 |
 | `timeoutMs` | `180000` | 单次检索超时 |

@@ -19,12 +19,12 @@ Object.defineProperty(ctx, 'credentials', {
   },
 })
 
-mod.apply(ctx, { model: 'qwen3.8-flash', apiKeyEnv: 'QWEN_TOKEN_PLAN_CN_API_KEY' })
+mod.apply(ctx, { model: process.argv[3] || 'qwen3.8-flash', apiKeyEnv: 'QWEN_TOKEN_PLAN_CN_API_KEY' })
 const p = reg[0]
-console.log('id:', p.id, '| available:', p.available(), '| ready:', await p.ready())
+console.log('id:', p.id, '| model:', process.argv[3] || 'qwen3.8-flash', '| available:', p.available(), '| ready:', await p.ready())
 const t0 = Date.now()
 try {
-  const r = await p.search({ query: 'GUAUSDT 币安 永续合约 项目' }, undefined)
+  const r = await p.search({ query: process.argv[4] || 'GUAUSDT 币安 永续合约 项目' }, undefined)
   console.log('OK', (Date.now() - t0) + 'ms sources', r.sources.length)
   for (const s of r.sources.slice(0, 4)) console.log('  -', s.title, s.url)
 } catch (e) {

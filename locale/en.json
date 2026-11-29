@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Qwen Token Plan Web Search",
-    "description": "Web search provider using the built-in web_search tool of Alibaba Bailian Token Plan (Qwen) over the Responses API. Requires your own Token Plan key; billed in Credits; roughly 10-60s per search; returns source URLs plus a short synthesis (no per-source snippets). Unofficial, not affiliated with Alibaba."
+    "title": "Token Plan CN Web Search",
+    "description": "Gives Qwen Token Plan (Alibaba Bailian monthly plan) real web search inside DSH: pick qwen-token-plan-cn as the DSH model and this plugin backs its Web Search with the Token Plan /responses built-in web_search — every search returns the URLs actually opened plus a cited synthesis. Default model deepseek-v4.1-flash, about 10-15s per search, billed in Credits; bring your own sk-sp- Token Plan key. Unofficial plugin, not affiliated with Alibaba or DeepSeek."
   }
 }
