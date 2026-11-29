@@ -34,8 +34,10 @@ dsh plugin --profile <name> add dsh-web-search-qwen
 桌面端「插件 → 发现」需要一个**索引 URL**。在「添加索引源」里填：
 
 ```
-https://unpkg.com/dsh-web-search-qwen@latest/market/index.json
+https://unpkg.com/dsh-web-search-qwen@0.2.2/market/index.json
 ```
+
+> 注意用**锁定版本**的地址。`@latest` 会 302 跳转到具体版本，而 DSH 的索引加载器不接受重定向，会报「无法读取此索引」。
 
 索引随包发布，所以只要包在 npm 上就能取到。也可以用：
 
